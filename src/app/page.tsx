@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 import { useState, useRef, useEffect } from "react";
 import { motion, MotionConfig } from "framer-motion";
 
@@ -48,9 +48,9 @@ const projects = [
 ];
 
 const exp = [
-  { y: "2025 â€” 2026", org: "ATB", role: "Full-Stack Development Internship", link: GH + "/employee-evaluation",
-    pts: ["HR evaluation management app: Spring Boot 3.3.2, Angular 17, MySQL", "N+1 â†’ N+2 â†’ employee workflow", "Secured REST APIs, JWT, 4-role RBAC, dashboards"] },
-  { y: "2024 â€” 2025", org: "TRANSTU", role: "Web Development Internship", link: GH + "/Gestion-de-stock-nettoyage",
+  { y: "2025 — 2026", org: "ATB", role: "Full-Stack Development Internship", link: GH + "/employee-evaluation",
+    pts: ["HR evaluation management app: Spring Boot 3.3.2, Angular 17, MySQL", "N+1 → N+2 → employee workflow", "Secured REST APIs, JWT, 4-role RBAC, dashboards"] },
+  { y: "2024 — 2025", org: "TRANSTU", role: "Web Development Internship", link: GH + "/Gestion-de-stock-nettoyage",
     pts: ["Stock management app for cleaning operations", "Built with Symfony 7"] },
 ];
 
@@ -83,10 +83,10 @@ function Terminal() {
   const run = (c: string) => {
     const cmd = c.trim().toLowerCase();
     const out: Record<string, string[]> = {
-      help: ["help Â· whoami Â· skills Â· projects Â· contact Â· clear"],
-      whoami: ["Jaber Boubaker â€” Cybersecurity engineering student @ ESPRIT", "Seeking a 6-month PFE internship from January 2027 (Ariana, Tunisia)"],
+      help: ["help · whoami · skills · projects · contact · clear"],
+      whoami: ["Jaber Boubaker — Cybersecurity engineering student @ ESPRIT", "Seeking a 6-month PFE internship from January 2027 (Ariana, Tunisia)"],
       skills: skills.map(([k, l]) => `${k}: ${l.join(", ")}`),
-      projects: projects.map((p) => `${p.n} ${p.title} â€” ${p.tag}`),
+      projects: projects.map((p) => `${p.n} ${p.title} — ${p.tag}`),
       contact: [MAIL, "+216 94 452 202"],
     };
     if (cmd === "clear") return setLines([]);
@@ -129,7 +129,7 @@ export default function Page() {
               ))}
             </ul>
             <a href={CV} download className="hidden rounded-lg border border-cyan-400/40 px-4 py-2 text-sm font-medium text-cyan-300 transition hover:bg-cyan-400/10 md:block">Download CV</a>
-            <button onClick={() => setOpen(!open)} aria-label="Menu" aria-expanded={open} className="text-white md:hidden">{open ? "âœ•" : "â˜°"}</button>
+            <button onClick={() => setOpen(!open)} aria-label="Menu" aria-expanded={open} className="text-white md:hidden">{open ? "✕" : "☰"}</button>
           </nav>
           {open && (
             <ul className="space-y-1 border-t border-white/5 bg-[#060b17] px-6 py-4 md:hidden">
@@ -144,20 +144,20 @@ export default function Page() {
         <section id="top" className="relative mx-auto grid max-w-6xl items-center gap-12 px-6 pb-24 pt-36 md:grid-cols-[1.3fr_1fr]">
           <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }}>
             <span className="inline-flex items-center gap-2 rounded-full border border-emerald-400/30 bg-emerald-400/10 px-4 py-1.5 font-mono text-xs text-emerald-300">
-              <span className="h-2 w-2 animate-pulse rounded-full bg-emerald-400" /> AVAILABLE Â· PFE JANUARY 2027
+              <span className="h-2 w-2 animate-pulse rounded-full bg-emerald-400" /> AVAILABLE · PFE JANUARY 2027
             </span>
             <h1 className="mt-6 text-5xl font-extrabold leading-[1.05] tracking-tight text-white md:text-7xl">
               Jaber<br /><span className="bg-gradient-to-r from-cyan-300 to-sky-500 bg-clip-text text-transparent">Boubaker.</span>
             </h1>
             <p className="mt-4 font-mono text-sm tracking-widest text-cyan-400">CYBERSECURITY ENGINEER</p>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-slate-400">
-              Cybersecurity engineering student passionate about building secure systems, detecting threats and strengthening digital infrastructures â€” Security Engineering, SOC, DevSecOps and Cloud Security.
+              Cybersecurity engineering student passionate about building secure systems, detecting threats and strengthening digital infrastructures — Security Engineering, SOC, DevSecOps and Cloud Security.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <a href="#projects" className="rounded-lg bg-cyan-400 px-6 py-3 font-semibold text-[#060b17] transition hover:-translate-y-0.5 hover:bg-cyan-300">Explore Projects â†’</a>
+              <a href="#projects" className="rounded-lg bg-cyan-400 px-6 py-3 font-semibold text-[#060b17] transition hover:-translate-y-0.5 hover:bg-cyan-300">Explore Projects →</a>
               <a href={CV} download className="rounded-lg border border-white/15 px-6 py-3 font-semibold text-white transition hover:-translate-y-0.5 hover:border-cyan-400/50">Download CV</a>
-              <a href={GH} target="_blank" rel="noopener noreferrer" className="rounded-lg border border-white/15 px-6 py-3 text-white transition hover:border-cyan-400/50">GitHub â†—</a>
-              <a href={LI} target="_blank" rel="noopener noreferrer" className="rounded-lg border border-white/15 px-6 py-3 text-white transition hover:border-cyan-400/50">LinkedIn â†—</a>
+              <a href={GH} target="_blank" rel="noopener noreferrer" className="rounded-lg border border-white/15 px-6 py-3 text-white transition hover:border-cyan-400/50">GitHub ↗</a>
+              <a href={LI} target="_blank" rel="noopener noreferrer" className="rounded-lg border border-white/15 px-6 py-3 text-white transition hover:border-cyan-400/50">LinkedIn ↗</a>
             </div>
           </motion.div>
 
@@ -169,8 +169,8 @@ export default function Page() {
             </div>
             <div className="rounded-xl border border-white/10 bg-white/[0.03] p-4 font-mono text-xs backdrop-blur">
               <p className="mb-3 text-slate-500">SECURITY_PANEL / STATUS</p>
-              {[["SOC / SIEM", "Wazuh Â· Splunk"], ["DEVSECOPS", "CI/CD Â· SAST Â· DAST"], ["CLOUD", "AWS Â· Azure"]].map(([a, b]) => (
-                <div key={a} className="flex justify-between border-t border-white/5 py-2"><span className="text-white">{a}</span><span className="text-slate-400">{b} <span className="text-emerald-400">â—</span></span></div>
+              {[["SOC / SIEM", "Wazuh · Splunk"], ["DEVSECOPS", "CI/CD · SAST · DAST"], ["CLOUD", "AWS · Azure"]].map(([a, b]) => (
+                <div key={a} className="flex justify-between border-t border-white/5 py-2"><span className="text-white">{a}</span><span className="text-slate-400">{b} <span className="text-emerald-400">?</span></span></div>
               ))}
             </div>
           </motion.div>
@@ -183,7 +183,7 @@ export default function Page() {
             <div className="space-y-5 text-lg leading-relaxed">
               <p className="text-xl text-white">I build solutions where security is not a feature added at the end, but part of the architecture.</p>
               <p>Cybersecurity engineering student at ESPRIT (engineering degree expected 2027). My background combines software development, application security, SOC/SIEM monitoring and automation, with a focus on infrastructure security, threat detection, Cloud Security and DevSecOps.</p>
-              <p>Languages: Arabic (native) Â· French (B2) Â· English (B2). Based in Ariana, Tunisia. Currently preparing FortiGate and ISO/IEC 27001/27002.</p>
+              <p>Languages: Arabic (native) · French (B2) · English (B2). Based in Ariana, Tunisia. Currently preparing FortiGate and ISO/IEC 27001/27002.</p>
             </div>
             <div className="grid grid-cols-1 gap-3">
               {[["SOC", "Detection"], ["DevSecOps", "Security pipelines"], ["Cloud", "Infrastructure"]].map(([a, b]) => (
@@ -224,7 +224,7 @@ export default function Page() {
                   <div className="flex flex-wrap gap-2">{p.stack.map((s) => <Chip key={s}>{s}</Chip>)}</div>
                   <p className="mb-2 mt-5 font-mono text-xs text-slate-500">SECURITY CONTROLS</p>
                   <ul className="flex flex-wrap gap-x-4 gap-y-1 text-sm text-emerald-300/90">{p.sec.map((s) => <li key={s}>+ {s}</li>)}</ul>
-                  <a href={p.link} target="_blank" rel="noopener noreferrer" className="mt-auto pt-6 text-sm font-semibold text-cyan-300 transition group-hover:translate-x-1">View repository â†—</a>
+                  <a href={p.link} target="_blank" rel="noopener noreferrer" className="mt-auto pt-6 text-sm font-semibold text-cyan-300 transition group-hover:translate-x-1">View repository ↗</a>
                 </article>
               </Reveal>
             ))}
@@ -240,9 +240,9 @@ export default function Page() {
                 <div className="relative rounded-xl border border-white/10 bg-white/[0.03] p-6">
                   <span className="absolute -left-[2.45rem] top-8 h-3 w-3 rounded-full bg-cyan-400 shadow-[0_0_12px_#22d3ee]" />
                   <p className="font-mono text-xs text-cyan-400">{e.y}</p>
-                  <h3 className="mt-1 text-xl font-bold text-white">{e.org} <span className="font-normal text-slate-400">â€” {e.role}</span></h3>
+                  <h3 className="mt-1 text-xl font-bold text-white">{e.org} <span className="font-normal text-slate-400">— {e.role}</span></h3>
                   <ul className="mt-3 list-disc space-y-1 pl-5 text-sm">{e.pts.map((x) => <li key={x}>{x}</li>)}</ul>
-                  <a href={e.link} target="_blank" rel="noopener noreferrer" className="mt-4 inline-block text-sm text-cyan-300 hover:underline">GitHub â†—</a>
+                  <a href={e.link} target="_blank" rel="noopener noreferrer" className="mt-4 inline-block text-sm text-cyan-300 hover:underline">GitHub ↗</a>
                 </div>
               </Reveal>
             ))}
@@ -251,10 +251,10 @@ export default function Page() {
             <h3 className="mb-5 font-mono text-xs tracking-widest text-cyan-400">CERTIFICATIONS & TRAINING</h3>
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
               {certs.map(([a, b]) => (
-                <div key={a} className="rounded-xl border border-white/10 bg-white/[0.03] p-5 transition hover:border-cyan-400/40"><p className="text-lg font-bold text-white">â—† {a}</p><p className="mt-1 text-sm">{b}</p></div>
+                <div key={a} className="rounded-xl border border-white/10 bg-white/[0.03] p-5 transition hover:border-cyan-400/40"><p className="text-lg font-bold text-white">◆ {a}</p><p className="mt-1 text-sm">{b}</p></div>
               ))}
             </div>
-            <p className="mt-4 text-sm text-slate-500">In preparation: FortiGate Â· ISO/IEC 27001 & 27002</p>
+            <p className="mt-4 text-sm text-slate-500">In preparation: FortiGate · ISO/IEC 27001 & 27002</p>
           </Reveal>
         </section>
 
@@ -282,9 +282,9 @@ export default function Page() {
           <div className="mb-3 flex justify-center gap-6">
             <a href={GH} target="_blank" rel="noopener noreferrer" className="hover:text-cyan-300">GitHub</a>
             <a href={LI} target="_blank" rel="noopener noreferrer" className="hover:text-cyan-300">LinkedIn</a>
-            <a href="#top" className="hover:text-cyan-300">â†‘ Top</a>
+            <a href="#top" className="hover:text-cyan-300">↑ Top</a>
           </div>
-          Â© 2026 JABER BOUBAKER Â· ARIANA, TUNISIA
+          © 2026 JABER BOUBAKER · ARIANA, TUNISIA
         </footer>
       </main>
     </MotionConfig>
