@@ -22,7 +22,7 @@ const projects: { n: string; tag: string; title: string; need: string; desc: str
   { n: "01", tag: "DevSecOps", title: "SecureShop", need: "Integrate security controls into the whole development lifecycle of an e-commerce app.",
     desc: "E-commerce application (Spring Boot, PostgreSQL, .NET components) containerized with Docker and automated with GitLab CI/CD.",
     sec: ["SAST", "SCA", "DAST", "Secret detection", "Trivy", "pre-commit"], stack: ["Spring Boot", "PostgreSQL", ".NET", "Docker", "GitLab CI/CD"], link: GH,
-    media: [{ src: P + "secureshop/architecture-technique.png", label: "Technical architecture" }, { src: P + "secureshop/capture-01.png", label: "Evidence 01" }, { src: P + "secureshop/capture-02.png", label: "Evidence 02" }, { src: P + "secureshop/capture-03.png", label: "Evidence 03" }] },
+    media: [{ src: P + "secureshop/architecture-technique.png", label: "Technical architecture" }, { src: P + "secureshop/capture-01.png", label: "Evidence 01" }, { src: P + "secureshop/capture-02.png", label: "Evidence 02" }, { src: P + "secureshop/capture-03.png", label: "Evidence 03" }, { src: P + "secureshop/secureshop-final.jfif", label: "SecureShop final evidence" }] },
   { n: "02", tag: "SOC / SIEM / SOAR", title: "Banking Threat Intelligence", need: "Study detection, analysis and response automation for a banking-style environment.",
     desc: "Design and study of a monitoring environment exploring alert collection, analysis and handling with open-source security tools.",
     sec: ["MITRE ATT&CK", "Alerting", "SOAR automation"], stack: ["Wazuh", "pfSense", "Shuffle", "TheHive", "MISP", "Cortex"], link: GH,
